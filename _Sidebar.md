@@ -1,3 +1,3 @@
 ## Getting Started
-- Home
+- [Home](https://github.com/FadingArrow560/Fading-Daze-SMP/wiki)
 - Game Play Guide
