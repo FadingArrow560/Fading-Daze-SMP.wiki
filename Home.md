@@ -22,33 +22,3 @@ Earn awesome in game rewards by voting for Fading Daze! <br>
 :computer:[Minecraft Servers](https://minecraftservers.org/server/652243)<br>
 :joystick:[Minecraft Server List](https://minecraft-server-list.com/server/501594/vote/)<br>
 :seedling:[Find Minecraft Server (pending approval)](https://findmcserver.com/server/m9pyzKRfaG)
-
-<!DOCTYPE html>
-
-<html style="margin:0px;">
-    <head>
-        <title>Fading Daze Wiki!</title>
-        <link rel="stylesheet" href="css/style.css"/>
-    </head>
-    <body style="margin:0px 25% 0px 25%;">
-        <header><h1>Fading Daze Wiki</h1></header>
-        <hr/>
-        <img src="resources/wiki-logo.png" style="width:70%; margin:0px 15% 0px 15%;"/>
-        <p>Welcome to the Fading Daze Minecraft Wiki, your definitive guide to all things in our server!
-        Dive into a treasure trove of knowledge as we unravel the mysteries of this in an exciting new season.
-        Whether you're a novice builder seeking guidance or a seasoned explorer in search of hidden secrets,
-        our wiki is your companion on the journey through the Fading Daze Minecraft Server.</p>
-
-        <div class="button-container">
-            <button onclick="window.location.href='https://discord.gg/fadingdaze'" class="discord-invite-button">
-                <img src="resources/discord-mark-white.png" style="width:30%; height:100%"/>
-                <p style="width:70%; text-align:center;">Join our Discord!</p>
-            </button>
-            <button onclick="window.location.href='https://fadingdaze.com/'" class="store-link-button">Visit our Store!</button>
-        </div>
-
-        <!-- Clears floats, do NOT remove -->
-        <div style="clear: both;"></div>
-    </body>
-</html>
-
