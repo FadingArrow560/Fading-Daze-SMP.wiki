@@ -11,3 +11,17 @@ Welcome to the Fading Daze Minecraft Wiki, your definitive guide to all things i
 <img src="https://github.com/FadingArrow560/Fading-Daze-SMP/assets/170216723/22b760d0-5c0c-42fd-8127-855192f3dc6f"  width="3%" height="1%">  [Join the Fading Daze Discord Server](discord.gg/fadingdaze) 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src="https://github.com/FadingArrow560/Fading-Daze-SMP/assets/170216723/4e27e4b9-7ab5-45cf-ace1-248d95e9a5bd"  width="3%" height="1%">  Visit [fadingdaze.com](http://fadingdaze.com/) for merch and more updates
 
+## Voting
+Earn awesome in game rewards by voting for Fading Daze! <br> 
+
+> [!Note]
+> When voting enter your in game username exactly as it appears. For bedrock users ensure to add the full stop before your username. <br>
+
+:sunglasses:[Best Minecraft Servers](https://best-minecraft-servers.co/server-fading-daze-smp.18508)<br>
+:ringed_planet:[Planet Minecraft (does not work for bedrock](https://www.planetminecraft.com/server/fading-daze-smp-amp-events/)<br>
+:computer:[Minecraft Servers](https://minecraftservers.org/server/652243)<br>
+:joystick:[Minecraft Server List](https://minecraft-server-list.com/server/501594/vote/)<br>
+:seedling:[Find Minecraft Server (pending approval)](https://findmcserver.com/server/m9pyzKRfaG)
+
+
+
